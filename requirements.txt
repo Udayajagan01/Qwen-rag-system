@@ -1,0 +1,15 @@
+# Qwen Multimodal RAG — Dependencies
+# NO tiktoken. NO sentence-transformers.
+
+torch>=2.1.0
+transformers>=4.37.0
+huggingface-hub>=0.20.0
+accelerate>=0.25.0
+safetensors>=0.4.0
+sentencepiece>=0.1.99
+faiss-cpu>=1.7.4
+PyMuPDF>=1.24.0
+Pillow>=10.0.0
+streamlit>=1.37.0
+numpy>=1.24.0
+tqdm>=4.66.0

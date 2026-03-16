@@ -1,0 +1,41 @@
+Qwen Model Family — Technical Reference
+
+Introduction
+Qwen is a family of large language models by Alibaba Cloud.
+
+Model Variants
+Qwen1.5 Series (sentencepiece tokenizer - no Rust needed):
+  - Qwen1.5-0.5B-Chat: Ultra-lightweight, runs on any CPU
+  - Qwen1.5-1.8B-Chat: Good balance of speed and quality
+  - Qwen1.5-7B-Chat: Strong general-purpose
+  - Qwen1.5-72B-Chat: Flagship performance
+
+Qwen2.5 Series (tiktoken tokenizer - needs Rust compiler):
+  - Qwen2.5-0.5B through Qwen2.5-72B
+  - Better benchmarks but harder to install
+
+Architecture
+Transformer decoder with innovations:
+  - Grouped Query Attention (GQA)
+  - RoPE positional encoding
+  - SwiGLU activation function
+
+Benchmarks (2024):
+  Model          | MMLU  | HumanEval | GSM8K
+  Qwen1.5-0.5B  | 45.2  |   31.8    | 48.7
+  Qwen1.5-7B    | 69.1  |   63.2    | 79.5
+  Qwen2.5-0.5B  | 47.5  |   35.4    | 52.1
+  Qwen2.5-72B   | 85.3  |   86.4    | 93.2
+
+Enterprise Use Cases
+1. Document Search with RAG pipelines
+2. Code Generation (50+ languages)
+3. Local CPU-only deployment for air-gapped environments
+4. Multimodal document processing
+
+Why Qwen1.5 for this project:
+The 1.5 series uses sentencepiece which is pure Python.
+No Rust compiler, no build errors, works everywhere.
+Quality is close to 2.5 for the 0.5B parameter class.
+
+License: All Qwen models are Apache 2.0 (free commercial use).

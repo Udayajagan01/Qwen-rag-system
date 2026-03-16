@@ -1,0 +1,41 @@
+# ============================================
+# Qwen Multimodal RAG — Requirements
+# ============================================
+# tiktoken is NOT listed here because it needs
+# a Rust compiler to build on many systems.
+# The setup script (setup.sh / setup.bat) will
+# attempt to install it automatically.
+# If tiktoken is missing, the app auto-falls
+# back to Qwen1.5 which uses sentencepiece.
+# ============================================
+
+# --- Core ML ---
+torch>=2.1.0
+transformers>=4.44.0
+accelerate>=0.25.0
+safetensors>=0.4.0
+sentencepiece>=0.1.99
+
+# --- Embeddings ---
+sentence-transformers>=2.7.0
+open-clip-torch>=2.24.0
+
+# --- Vector Store ---
+faiss-cpu>=1.7.4
+
+# --- Document Processing ---
+PyMuPDF>=1.24.0
+Pillow>=10.0.0
+
+# --- Frontend ---
+streamlit>=1.37.0
+plotly>=5.18.0
+
+# --- Utilities ---
+numpy>=1.24.0
+scipy>=1.11.0
+tqdm>=4.66.0
+pyyaml>=6.0.1
+
+# --- Optional (needs Rust compiler) ---
+# tiktoken==0.7.0
